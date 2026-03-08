@@ -1,0 +1,300 @@
+/* =========================
+   PREMIUM COLOR SYSTEM
+========================= */
+
+:root {
+    --brand-blue: #3C6AAB;
+    --navy-dark: #0F1F3A;
+    --bg-soft: #F4F6FA;
+    --white: #FFFFFF;
+    --text-main: #1F2933;
+    --text-muted: #6B7280;
+    --border-light: #E5E7EB;
+}
+
+
+/* =========================
+   RESET & BASE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background: var(--bg-soft);
+    color: var(--text-main);
+    line-height: 1.65;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--brand-blue);
+    text-decoration: none;
+}
+
+
+/* =========================
+   LAYOUT
+========================= */
+
+.container {
+    max-width: 1120px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.section {
+    padding: 70px 0;
+}
+
+.section.light {
+    background: var(--white);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 52px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-block;
+    transition: all 0.25s ease;
+}
+
+.primary {
+    background: var(--brand-blue);
+    color: #fff;
+}
+
+.primary:hover {
+    background: #345f9a;
+}
+
+.secondary {
+    background: var(--navy-dark);
+    color: #fff;
+}
+
+.secondary:hover {
+    background: #0b172d;
+}
+
+.outline {
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+.outline:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.cta-group .btn {
+    margin-right: 12px;
+    margin-top: 12px;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 31, 58, 0.65);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 2.4rem;
+    max-width: 760px;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    max-width: 720px;
+    color: #e5e7eb;
+}
+
+.highlights {
+    margin: 24px 0;
+    list-style: none;
+}
+
+.highlights li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+
+/* =========================
+   TWO COLUMN
+========================= */
+
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: center;
+}
+
+.image {
+    border-radius: 10px;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.features {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.features li {
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   PRICING
+========================= */
+
+.pricing {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.card {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 28px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--brand-blue);
+    margin: 12px 0;
+}
+
+.note {
+    margin-top: 24px;
+    color: var(--text-muted);
+}
+
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.gallery img {
+    border-radius: 10px;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.section p {
+    margin-bottom: 10px;
+}
+
+.section p a {
+    font-weight: 500;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: var(--navy-dark);
+    color: #fff;
+    text-align: center;
+    padding: 36px 20px;
+}
+
+.footer p {
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .two-col {
+        grid-template-columns: 1fr;
+    }
+    .hero h1 {
+        font-size: 1.85rem;
+    }
+    .hero-content {
+        padding: 80px 20px;
+    }
+}
